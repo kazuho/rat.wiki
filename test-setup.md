@@ -43,7 +43,7 @@ Assume networks like follows.
                                         testnet (192.168.1.0/24)      
 ```
 
-`testnode` should be set up as follows. This setup forwards all packets arriving from testnet to the tuntap device. Packets to 192.168.0.139 are forwarded to the tuntap device as well.
+`eth0` and `eth1` of `testnode` should be configured as ordinary. Then, in addition, following setup should be applied. This setup forwards all packets arriving from testnet to the tuntap device. Packets to 192.168.0.139 are forwarded to the tuntap device as well.
 
 ```
 # echo '100 RAT' >> /etc/iproute2/rt_table   # run this only once
