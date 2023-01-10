@@ -18,7 +18,7 @@ Benchmark:
 % iperf3 -p 5555 -c 10.1.2.4
 ```
 
-iperf3 client sends packets to 10.1.2.4:5555. They are rewritten by reflector.rb and are sent back to the iperf server. Packets being sent from the server are rewritten and sent back the same way.
+iperf3 client sends packets from 10.1.2.254 (the address assigned to the tuntap device) to 10.1.2.4:5555. The packets are routed to the tuntap device, and gets read by reflector.rb. reflector.rb rewrites the address tuple and sends them back to the iperf server. Packets being sent from the server are rewritten and sent back the same way.
 
 rat.rb
 ---
