@@ -51,7 +51,7 @@ Assume networks like follows.
 # ip tuntap add dev rat mode tun user $USER
 # ip link set rat up
 # ip route add default dev rat table RAT
-# ip rule add from 192.168.1.0/24 iif enx8cae4ce14c48 table RAT
+# ip rule add from 192.168.1.0/24 iif eth1 table RAT
 # ip route add 192.168.0.139 dev rat
 ```
 
